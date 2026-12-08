@@ -1,16 +1,22 @@
-## Hi there 👋
+# 🌐 Portfólio de [Seu Nome]
 
-<!--
-**isabelelisboa018/isabelelisboa018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Portfólio pessoal desenvolvido com HTML, CSS e JavaScript, publicado via GitHub Pages.
 
-Here are some ideas to get you started:
+## 🔗 Acesse
+👉 https://[seu-usuario].github.io
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+- HTML5
+- CSS3 (variáveis, Grid, Flexbox, modo escuro)
+- JavaScript (alternância de tema com localStorage)
+
+## ✨ Funcionalidades
+- Layout responsivo (mobile-first)
+- Menu fixo com navegação por âncoras
+- Modo claro/escuro com preferência salva
+- Seções: Sobre, Habilidades, Projetos e Contato
+
+## 🚀 Como rodar localmente
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/[seu-usuario]/[seu-usuario].github.io.git
