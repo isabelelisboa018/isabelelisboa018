@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de [Seu Nome] — Estudante de Informática para Internet (IFCE)" />
+  <title>[Seu Nome] — Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== MENU FIXO ===== -->
+  <header>
+    <nav>
+      <a href="#home" class="logo">[Seu Nome]</a>
+      <div class="nav-direita">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <button id="tema" aria-label="Alternar tema claro/escuro">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== APRESENTAÇÃO ===== -->
+  <section id="home" class="hero">
+    <h1>Olá, eu sou [Seu Nome] 👋</h1>
+    <p class="destaque">Estudante de Informática para Internet | Desenvolvedora em formação</p>
+    <p class="tech">Python · HTML · CSS · Java</p>
+    <div class="botoes">
+      <a href="#projetos" class="btn">Ver projetos</a>
+      <a href="https://github.com/[seu-usuario]" class="btn-outline" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>
+      Sou estudante do 2º ano do Ensino Médio Integrado ao Técnico em Informática
+      para Internet pelo IFCE, com sólida base em programação (Python, HTML, CSS e Java).
+      Atuei na monitoria da Etapa Cearense da Robo World Cup FIRA Brasil e sou bolsista
+      CNPq na Biblioteca do Instituto. Também curso Mandarim, ampliando minhas
+      competências linguísticas e interculturais.
+    </p>
+  </section>
+
+  <!-- ===== HABILIDADES ===== -->
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="grid-habilidades">
+      <div class="card-habilidade">
+        <h3>Técnicas</h3>
+        <ul>
+          <li>Python</li>
+          <li>HTML &amp; CSS</li>
+          <li>Java</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+      <div class="card-habilidade">
+        <h3>Idiomas</h3>
+        <ul>
+          <li>Português — nativo</li>
+          <li>Mandarim — [nível]</li>
+          <li>Inglês — [nível]</li>
+        </ul>
+      </div>
+      <div class="card-habilidade">
+        <h3>Soft skills</h3>
+        <ul>
+          <li>Organização</li>
+          <li>Comunicação</li>
+          <li>Proatividade</li>
+          <li>Trabalho em equipe</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJETOS ===== -->
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="grid-projetos">
+
+      <!-- 👇 Duplique este bloco para cada novo projeto -->
+      <article class="card-projeto">
+        <h3>[Nome do projeto]</h3>
+        <p>[Descrição curta: o que o projeto faz e qual problema resolve.]</p>
+        <p class="tags"><span>Python</span><span>[outra tech]</span></p>
+        <div class="links">
+          <a href="https://github.com/[seu-usuario]/[repositorio]" target="_blank" rel="noopener">Código</a>
+          <a href="[link da demo, se houver]" target="_blank" rel="noopener">Demo</a>
+        </div>
+      </article>
+
+      <article class="card-projeto">
+        <h3>[Nome do projeto]</h3>
+        <p>[Descrição curta.]</p>
+        <p class="tags"><span>HTML</span><span>CSS</span></p>
+        <div class="links">
+          <a href="https://github.com/[seu-usuario]/[repositorio]" target="_blank" rel="noopener">Código</a>
+        </div>
+      </article>
+      <!-- 👆 Fim do bloco de projeto -->
+
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Vamos conversar? Me encontre nas redes:</p>
+    <div class="botoes">
+      <a href="mailto:[seuemail@exemplo.com]" class="btn">E-mail</a>
+      <a href="https://linkedin.com/in/[seuperfil]" class="btn-outline" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/[seu-usuario]" class="btn-outline" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 [Seu Nome] — Feito com HTML, CSS e GitHub Pages.</p>
+  </footer>
+
+  <!-- ===== SCRIPT DO MODO ESCURO (opcional) ===== -->
+  <script>
+    const botaoTema = document.getElementById('tema');
+    const temaSalvo = localStorage.getItem('tema');
+
+    if (temaSalvo === 'escuro') {
+      document.body.classList.add('escuro');
+      botaoTema.textContent = '☀️';
+    }
+
+    botaoTema.addEventListener('click', () => {
+      document.body.classList.toggle('escuro');
+      const escuro = document.body.classList.contains('escuro');
+      botaoTema.textContent = escuro ? '☀️' : '🌙';
+      localStorage.setItem('tema', escuro ? 'escuro' : 'claro');
+    });
+  </script>
+
+</body>
+</html>
